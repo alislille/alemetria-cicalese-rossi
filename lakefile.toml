@@ -1,0 +1,52 @@
+name = "RU8"
+version = "1.0.0"
+defaultTargets = ["FinalCandidate"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "Arithmetic"
+git = "https://github.com/lsernau/abc-lean"
+rev = "6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+
+[[lean_lib]]
+name = "RU8"
+
+[[lean_lib]]
+name = "CP17_ArithmeticPreparation"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "EisensteinRoute"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "CenteredBall"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "Finiteness"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "BinomialRoots"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "Bridge"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "CheckedInterface"
+leanOptions.autoImplicit = true
+
+[[lean_lib]]
+name = "FinalCandidate"
+leanOptions.autoImplicit = true
