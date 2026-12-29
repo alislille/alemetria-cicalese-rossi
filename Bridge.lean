@@ -1,6 +1,10 @@
-import Finiteness
-import BinomialRoots
-import CP17_ArithmeticPreparation
+module
+
+public import Finiteness
+public import BinomialRoots
+public import CP17_ArithmeticPreparation
+
+@[expose] public section
 
 namespace RU8.BinomialReduction
 open Real Polynomial UniqueFactorizationMonoid

@@ -1,4 +1,8 @@
-import RU8.Finish
+module
+
+public import RU8.Finish
+
+@[expose] public section
 namespace RU8
 
 /-- Elementary quantified threshold: every fixed polynomial monomial is bounded

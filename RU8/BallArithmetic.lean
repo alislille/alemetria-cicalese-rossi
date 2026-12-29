@@ -1,6 +1,10 @@
-import RU8.Weight
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Data.Nat.Factorial.BigOperators
+module
+
+public import RU8.Weight
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Data.Nat.Factorial.BigOperators
+
+@[expose] public section
 
 namespace RU8
 

@@ -1,6 +1,10 @@
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Fintype.Basic
+module
+
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Basic
+
+@[expose] public section
 
 /-!
 # Ordered Ulam–Rényi game. Private development, A. V. Blinkova, RUDN University.

@@ -1,4 +1,8 @@
-import RU8.RootBounds
+module
+
+public import RU8.RootBounds
+
+@[expose] public section
 namespace RU8
 
 /-- All states in a controlled approximate phase, not a single path: once both

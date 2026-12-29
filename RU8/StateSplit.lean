@@ -1,6 +1,10 @@
-import RU8.OriginalLine
-import RU8.Balance
-import RU8.BallArithmetic
+module
+
+public import RU8.OriginalLine
+public import RU8.Balance
+public import RU8.BallArithmetic
+
+@[expose] public section
 
 namespace RU8
 

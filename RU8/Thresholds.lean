@@ -1,4 +1,8 @@
-import RU8.GlobalPhases
+module
+
+public import RU8.GlobalPhases
+
+@[expose] public section
 
 namespace RU8
 

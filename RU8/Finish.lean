@@ -1,4 +1,8 @@
-import RU8.Endgame
+module
+
+public import RU8.Endgame
+
+@[expose] public section
 
 namespace RU8
 
@@ -83,7 +87,7 @@ lemma budgetMass_false {m k : ℕ} (s : State m) (q : Question m k) :
   apply Finset.sum_congr rfl
   intro x hx
   have hh := remaining_decay (s x)
-  by_cases h : x∈q.points <;> simp [step,h] <;> omega
+  by_cases h : x∈q.points <;> simp [step,h]; omega
 
 /-- Exact score half and exact lower half of active marks at sparse states. -/
 theorem marked_phase_step {m e r : ℕ} (s : State m)

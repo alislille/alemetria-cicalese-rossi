@@ -1,4 +1,8 @@
-import Bridge
+module
+
+public import Bridge
+
+@[expose] public section
 /- This module checks the client of the external interface without implementing or assuming it.
 The pinned source constant is not imported here. The argument H remains visible. -/
 namespace RU8.Interface

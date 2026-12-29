@@ -1,4 +1,8 @@
-import RU8.Correction
+module
+
+public import RU8.Correction
+
+@[expose] public section
 
 namespace RU8.FiniteSplit
 

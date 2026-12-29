@@ -1,7 +1,11 @@
-import Mathlib
-import CenteredBall
-import EisensteinRoute
-import RU8.GlobalConstruction
+module
+
+public import Mathlib
+public import CenteredBall
+public import EisensteinRoute
+public import RU8.GlobalConstruction
+
+@[expose] public section
 
 namespace RU8.DyadicFiniteness
 open Polynomial UniqueFactorizationMonoid

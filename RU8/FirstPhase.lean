@@ -1,4 +1,8 @@
-import RU8.Thresholds
+module
+
+public import RU8.Thresholds
+
+@[expose] public section
 namespace RU8
 
 /-- Ceiling majorant for the potential of every branch at time t. Integral

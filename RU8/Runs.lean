@@ -1,4 +1,8 @@
-import RU8.FiniteSplit
+module
+
+public import RU8.FiniteSplit
+
+@[expose] public section
 
 /-! Discrete run selection on the original line; eliminated positions may have both
 ordinary and active indicator zero. -/

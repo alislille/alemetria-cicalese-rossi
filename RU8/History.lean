@@ -1,4 +1,8 @@
-import RU8.Statement
+module
+
+public import RU8.Statement
+
+@[expose] public section
 
 namespace RU8
 

@@ -1,4 +1,8 @@
-import RU8.FirstPhase
+module
+
+public import RU8.FirstPhase
+
+@[expose] public section
 namespace RU8
 
 /-- Smaller exponents inflate no more than the full switch exponent, expressed

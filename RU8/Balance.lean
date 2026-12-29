@@ -1,4 +1,8 @@
-import RU8.Weight
+module
+
+public import RU8.Weight
+
+@[expose] public section
 
 namespace RU8
 

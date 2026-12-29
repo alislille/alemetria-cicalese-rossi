@@ -1,4 +1,8 @@
-import RU8.StateSplit
+module
+
+public import RU8.StateSplit
+
+@[expose] public section
 
 namespace RU8
 open FiniteSplit

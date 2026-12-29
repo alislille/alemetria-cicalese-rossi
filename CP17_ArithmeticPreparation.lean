@@ -1,4 +1,8 @@
-import RU8.GlobalConstruction
+module
+
+public import RU8.GlobalConstruction
+
+@[expose] public section
 
 namespace RU8.ArithmeticPreparation
 

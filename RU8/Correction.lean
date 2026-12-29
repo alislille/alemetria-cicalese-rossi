@@ -1,4 +1,8 @@
-import RU8.Runs
+module
+
+public import RU8.Runs
+
+@[expose] public section
 
 namespace RU8.FiniteSplit
 

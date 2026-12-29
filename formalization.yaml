@@ -1,0 +1,98 @@
+version: v0.4
+project:
+  name: 'Alemetria: Two Intervals Suffice for Optimal Search with Erroneous Answers: The Cicalese–Rossi Problem'
+  description: |
+    In sociology, researchers must justify the transition from observations to a conclusion about the attribute under study. Respondents' answers can contain errors, and the same set of answers may be compatible with several values of an attribute. This raises a methodological problem: which questions must be asked, and how many suffice, to rule out alternative values and justify identifying the unknown value even when answers are erroneous?
+
+    The work of [Yu. N. Tolstova](https://soc4m.ru/index.php/soc4m/article/view/3867) examines the foundations and conditions of applicability of sociological measurement. [N. S. Babich](https://www.soc4m.ru/index.php/soc4m/article/view/SCPQYW), in his analysis of Tolstova's theoretical legacy, elucidates measurement as model-based observation encompassing concept formation, the selection of observational means, and the interpretation of results. In this approach, the justification of a conclusion depends not only on the answers but also on which alternative states the measurement procedure itself can distinguish. Alemetria formalizes this problem in terms of decision preservation and the informational limitations of observations.
+
+    The proof draws on Alemetria's analytical principles: the [Decision Preservation theorem](https://github.com/alislille/alemetria-decision-preservation), the [theorem on robustness of repetition plans and the criterion for justified classification under observation errors](https://github.com/alislille/alemetria-conclusions-under-data-errors), and the [recoverability criterion via projection LOC-AL](https://zenodo.org/records/22863909). These principles enabled the transition from conditions for justified conclusions to the construction of an adaptive sequence of questions.
+
+    We consider the task of adaptively identifying one of 2ᵐ ordered values by binary answers, allowing at most e errors. [F. Cicalese and M. Rossi](https://arxiv.org/abs/1708.08738v2) posed the question of the number of intervals required to construct an optimal search strategy. A broader question concerning the optimality of bi-interval queries was formulated by [A. Pelc](https://doi.org/10.1016/S0304-3975%2801%2900303-6) in 2002.
+
+    We prove that, for every fixed e ≥ 2, there exists a threshold M(e) such that, for all m ≥ M(e), questions asking whether the unknown value belongs to the union of at most two intervals in the original ordered scale suffice. The strategy attains the information-theoretic minimum number of questions q, namely the least integer q satisfying
+
+    2ᵐ · Σᵢ₌₀ᵉ C(q,i) ≤ 2ᵠ.
+
+    The resulting constant upper bound is incompatible with the Θ(e) conjecture stated in the abstract of the original paper and strengthens the O(e) upper bound proposed in its main text. The result does not establish that two intervals are necessary and does not automatically extend to arbitrary m and e. In sociological research, the theorem establishes a mathematical bound on the efficiency of adaptive measurement of a stable ordered attribute when the error bound has been justified in advance; it does not establish the empirical validity of a scale or the reliability of answers.
+
+    The proof is implemented in the Lean 4.36.0 module system using the formalized [Roth–Ridout theorem](https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Corollaries/Subspace/RothRidout.lean#L353-L358). Lean kernel verification completed successfully, with no unproved hypotheses in the final proof and no additional axioms beyond Lean's standard axioms.
+
+    **Author and AI contributions.** A.V.Blinkova: development of the scientific concept and theoretical-methodological foundations of Alemetria; formulation of the principle of justified conclusions through decision preservation across all states compatible with the observations; formulation of the research problem and selection of the Cicalese–Rossi problem to test the applicability of the developed apparatus. AI: construction of the two-interval strategy, derivation of arithmetic slack using the Roth–Ridout theorem, mathematical proof, formalization, and independent verification in Lean.
+
+    [Original code publication](https://github.com/alislille/alemetria-cicalese-rossi/tree/51d3c70a0488dad996107d7f6e25cd12929b6034). Author-owned materials are distributed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); commercial use without separate authorization is prohibited. This restriction does not apply to mathematical ideas as such. Third-party libraries retain their own licenses.
+  authors:
+  - A.V.Blinkova
+  responsible_maintainers:
+  - A.V.Blinkova
+  license: CC-BY-NC-4.0
+classification:
+  arxiv:
+  - math.CO
+  - math.NT
+sources:
+- type: other
+  title: 'Alemetria: Two Intervals Suffice for Optimal Search with Erroneous Answers: The Cicalese–Rossi Problem'
+  authors:
+  - A.V.Blinkova
+  relationship: adapts
+  note: This is the module-system port of the same original proof, already presented in the author’s earlier public Lean source commit. The mathematical target and proof are unchanged.
+  id: https://github.com/alislille/alemetria-cicalese-rossi/tree/51d3c70a0488dad996107d7f6e25cd12929b6034
+  location: https://github.com/alislille/alemetria-cicalese-rossi/tree/51d3c70a0488dad996107d7f6e25cd12929b6034
+  license: CC-BY-NC-4.0
+  author_endorsement: participated
+- type: paper
+  title: 'On the Multi-Interval Ulam-Rényi Game: for 3 lies 4 intervals suffice'
+  authors:
+  - Ferdinando Cicalese
+  - Massimiliano Rossi
+  relationship: background
+  note: Original problem and conjectured linear growth; we prove the stated constant upper bound, not an exact value for every e.
+  id: https://doi.org/10.1016/j.tcs.2019.12.028
+  location: https://arxiv.org/abs/1708.08738v2
+  author_endorsement: not-contacted
+- type: paper
+  title: Rational approximations to algebraic numbers
+  authors:
+  - D. Ridout
+  relationship: background
+  note: Diophantine approximation background; the proof explicitly uses the formalized effective Roth–Ridout result in the separately licensed ported library.
+  id: https://doi.org/10.1112/S0025579300001182
+related_formalizations:
+- id: https://github.com/alislille/alemetria-cicalese-rossi/tree/51d3c70a0488dad996107d7f6e25cd12929b6034
+  relationship: adapts
+  note: Exact earlier proof and source-only publication; same theorem in module-system format.
+- id: https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16
+  relationship: builds-on
+  note: 598-source dependency closure from this exact commit, modified to use Lean modules; upstream notices and the complete diff provided.
+automation:
+  methods:
+  - method: agent
+    tool_setup: Astra Persistent contributed to the prior proof; Astra Ultra ported and checked the Lean modules; a separate Astra Max audit checked mathematical correspondence and legacy machine evidence. Lean 4.36 and scripted import/kernel-replay checks.
+    notes: A.V.Blinkova formulated the sociological problem, developed Alemetria’s framework, and selected this adaptive formulation. AI developed the two-interval strategy, the arithmetic reduction and Lean proof, and performed the module port. See the author-approved abstracts for details.
+    models:
+    - GPT-6.3 Astra
+    - GPT-6.2 Astra
+    framework: Multi-agent iterative research and formalization; independent model verification
+review:
+  status: agent-reviewed
+  notes: A separate review model checked the exact mathematical statement against the original problem and inspected the legacy machine evidence. The 598-module port and final proof were checked by Lean and kernel replay; the official Comparator and Palomar review remain outstanding.
+status:
+  scope: The exact eventual two-interval result for each fixed integer e ≥ 2, all sufficiently large m. Neither a uniform threshold over e nor a lower bound k_e ≥ 2 is asserted. Deliberate Challenge theorem hole excluded from the proof counts.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+fidelity:
+  divergences: The compared result proves an upper bound of two intervals in the original ordered Ulam–Rényi game. It does not claim optimal interval count or a non-asymptotic bound. The module port changes neither the statement nor the mathematical proof of the prior author-owned source.
+alignment:
+  namespace: RU8
+  statements:
+  - source: Cicalese–Rossi arXiv:1708.08738v2, abstract and Main Question; earlier author-owned proof commit 51d3c70a0488dad996107d7f6e25cd12929b6034
+    lean: RU8.PinnedRidout.two_intervals_all_fixed_error_budgets
+    module: RossiCicalese.Solution
+    status: proved
+    note: The exact statement is defined in Challenge and requires a full adaptive winning tree at the least integer satisfying the sphere bound; fixed e and sufficiently large m.
+acknowledgements: RUDN University; Luke Sernau and the abc-lean contributors; the Alpöge–Anonymous–Claude formal development; Mathlib contributors. AI contributions and independent review are described in the approved abstracts.

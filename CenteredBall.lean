@@ -1,8 +1,12 @@
-import Mathlib.Algebra.Polynomial.Monic
-import Mathlib.Analysis.Polynomial.Basic
-import Mathlib.RingTheory.Radical.Basic
-import Mathlib.Tactic
-import RU8.BallArithmetic
+module
+
+public import Mathlib.Algebra.Polynomial.Monic
+public import Mathlib.Analysis.Polynomial.Basic
+public import Mathlib.RingTheory.Radical.Basic
+public import Mathlib.Tactic
+public import RU8.BallArithmetic
+
+@[expose] public section
 
 namespace RU8.CenteredBall
 open Polynomial Asymptotics

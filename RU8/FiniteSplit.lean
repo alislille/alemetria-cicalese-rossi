@@ -1,4 +1,8 @@
-import RU8.Balance
+module
+
+public import RU8.Balance
+
+@[expose] public section
 
 /-!
 A finite two-ended sweep replaces the continuous intermediate-value argument of CP02.

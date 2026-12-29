@@ -1,6 +1,10 @@
-import Mathlib.NumberTheory.Real.Irrational
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import EisensteinRoute
+module
+
+public import Mathlib.NumberTheory.Real.Irrational
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import EisensteinRoute
+
+@[expose] public section
 namespace RU8.BinomialRoots
 open Polynomial
 noncomputable def f (e m : ℕ) : ℤ[X] := X^e-C (m:ℤ)

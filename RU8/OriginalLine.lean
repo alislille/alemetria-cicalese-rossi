@@ -1,4 +1,9 @@
-import RU8.Sparse
+module
+
+public import RU8.Sparse
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 namespace RU8
 

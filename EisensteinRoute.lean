@@ -1,8 +1,12 @@
-import Mathlib.NumberTheory.Bertrand
-import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.Tactic
-import RU8.BallArithmetic
+module
+
+public import Mathlib.NumberTheory.Bertrand
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.Tactic
+public import RU8.BallArithmetic
+
+@[expose] public section
 
 /-! Private RU8 arithmetic bridge, independent of Roth–Ridout.
 A.V.Blinkova, RUDN University. Source includes no assumptions about an unbuilt dependency. -/

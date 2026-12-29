@@ -1,0 +1,12 @@
+{
+  "challenge_module": "RossiCicalese.Challenge",
+  "solution_module": "RossiCicalese.Solution",
+  "theorem_names": [
+    "RU8.PinnedRidout.two_intervals_all_fixed_error_budgets"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

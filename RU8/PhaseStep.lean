@@ -1,4 +1,8 @@
-import RU8.Approximate
+module
+
+public import RU8.Approximate
+
+@[expose] public section
 
 namespace RU8
 

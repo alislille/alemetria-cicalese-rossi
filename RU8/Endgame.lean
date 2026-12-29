@@ -1,4 +1,8 @@
-import RU8.PhaseStep
+module
+
+public import RU8.PhaseStep
+
+@[expose] public section
 
 namespace RU8
 open FiniteSplit
